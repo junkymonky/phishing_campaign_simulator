@@ -1,0 +1,5 @@
+[
+    {"username": "user1", "trained": false},
+    {"username": "user2", "trained": true},
+    {"username": "user3", "trained": false}
+]
